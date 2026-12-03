@@ -1,0 +1,165 @@
+{
+  "v": 2,
+  "files": {
+    "locales/vi/content_sample.json": {
+      "h": "08e37778712cb4067a397caa265ffa5bf1d9da1a23c77c0aa59676791a3d3117",
+      "s": 9428
+    },
+    "locales/vi/grade_3_curriculum.json": {
+      "h": "8c218c6d2220c037b7e5b20f282e688fc74be200f0a43714949751dfc576767e",
+      "s": 208708
+    },
+    "locales/vi/grade_4_curriculum.json": {
+      "h": "21e5935a4b37780031043b2665d6b45547733c60b8fb9429e10b1db9aa5b1601",
+      "s": 83780
+    },
+    "locales/vi/grade_5_curriculum.json": {
+      "h": "310c54f23c703cdeb7b566ffe903c9f6b911d005a51f14d915db734cc37117d4",
+      "s": 178276
+    },
+    "locales/vi/grade_6_curriculum.json": {
+      "h": "41777976e185a9dfc453403f8fdb8398d360ff3489ad8701085109009827fd26",
+      "s": 433348
+    },
+    "locales/ja/content_sample.json": {
+      "h": "f44100a0e79ebd136dfb3f50ffd4e197b46443f998aadcffc07831fe4ccabcea",
+      "s": 10196
+    },
+    "locales/ja/grade_3_curriculum.json": {
+      "h": "55ec911d2ecea8dea96e7d7b4fe6821ab43d61fbe0243dfaabc33a4798974f63",
+      "s": 223732
+    },
+    "locales/ja/grade_4_curriculum.json": {
+      "h": "15eb24dcdb47e165d29a0ebe3e3be1db5f30309dfcd4f233533ff3c556f78525",
+      "s": 93188
+    },
+    "locales/ja/grade_5_curriculum.json": {
+      "h": "58a486c4dc3f6735943025bba3c45a4fb45e33b4a3203c0fb1d79fb3cfcac515",
+      "s": 176244
+    },
+    "locales/ja/grade_6_curriculum.json": {
+      "h": "743f88fd2c70e79a8ed970271238705a6210f4baa8686189d11707934874ea4b",
+      "s": 393716
+    },
+    "core/content_sample.json": {
+      "h": "8855216d030860aba592b13f48ec4959e6b46c09d5b0dc894bb59993a91174ae",
+      "s": 13540
+    },
+    "core/grade_3_curriculum.json": {
+      "h": "efad0584777b110df23314838fe020af5c13ec01b34d9b2948801ba6b3df5306",
+      "s": 330724
+    },
+    "core/grade_4_curriculum.json": {
+      "h": "7584f6a631eefe9ec74259267da3bff3cb34c2e7ef0130af962048fee30b7d84",
+      "s": 154356
+    },
+    "core/grade_5_curriculum.json": {
+      "h": "2af56134fdd80b83329e7e4e99f7f27c2aded618b306b138320d42c86340c06f",
+      "s": 242692
+    },
+    "core/grade_6_curriculum.json": {
+      "h": "34efb4a3ab98b45b2800121524700a677fd8b8d85a52b7fc074f22c30cbf43d6",
+      "s": 427524
+    },
+    "core/grade_1_curriculum.json": {
+      "h": "9ca7d9763e116fd3c70382f0adf2de6daa79624215cff9268323149243804939",
+      "s": 101460
+    },
+    "locales/vi/grade_1_curriculum.json": {
+      "h": "79720d3cf01b438a890a5edceb3b8395e804f821bb14979107657249bcae0947",
+      "s": 49156
+    },
+    "locales/ja/grade_1_curriculum.json": {
+      "h": "83328fc66624c9bd68d588d2744734bc26c8bb2b2071402fed0cfa548499bf39",
+      "s": 55012
+    },
+    "core/grade_2_curriculum.json": {
+      "h": "14e4641772a0183f4bac73b78773365ec028548674f002265263bb943c4f83e1",
+      "s": 113140
+    },
+    "locales/vi/grade_2_curriculum.json": {
+      "h": "2312bfcdeb56f4ccf78c1a43fa5dd4998ddb003815cece14f10402de6f4060ff",
+      "s": 58116
+    },
+    "locales/ja/grade_2_curriculum.json": {
+      "h": "9b797e8333dd53e4a34e799456ee1d5b8548a9dd665f858d2ffc3def4dc950fd",
+      "s": 60148
+    },
+    "core/grade_7_curriculum.json": {
+      "h": "7711c320694ff9716e411e8b7e507d5cd9a2ecf4d65abed2c1f8ee7d1cffcd13",
+      "s": 168660
+    },
+    "locales/vi/grade_7_curriculum.json": {
+      "h": "63e79711c881863562ea81a7c43be541daed0b2c33dc7261151026ed56870746",
+      "s": 86564
+    },
+    "locales/ja/grade_7_curriculum.json": {
+      "h": "5abe39d746fe1cc2a31f51a975dce4a829c12624e984119573bdd6b47a52b636",
+      "s": 83956
+    },
+    "core/grade_8_curriculum.json": {
+      "h": "07f3067c9e472aae77029b587dac95f8cf640f7c023cbdf5b5f23a86b2f6209e",
+      "s": 178036
+    },
+    "locales/vi/grade_8_curriculum.json": {
+      "h": "6f072ae7a774ee8286f0698b4e43cdc009f667a0e47dba9eb3966c4e2aa51328",
+      "s": 88500
+    },
+    "locales/ja/grade_8_curriculum.json": {
+      "h": "cdb870acdfcca63a2c97336a353e86b6aff6197ce2c9057b396e36c57007d8c4",
+      "s": 86036
+    },
+    "core/grade_9_curriculum.json": {
+      "h": "d6aaee37279f12590bdf8279f7fdabeef08a9c46ab4b9e1e665b809dbedf23b4",
+      "s": 209716
+    },
+    "locales/vi/grade_9_curriculum.json": {
+      "h": "ca760a0d86d664312316a95093cf1bb1f71bbee0a474c800f3e60feedbb13e00",
+      "s": 101748
+    },
+    "locales/ja/grade_9_curriculum.json": {
+      "h": "92c042b9320eaf27e53116563fcdacff8078979e553b279b7d76734b4e52a3ba",
+      "s": 101396
+    },
+    "core/grade_10_curriculum.json": {
+      "h": "41c4ccb775c0174047c605ab60502c384b19826c796d254ce4dce5f749bd43ee",
+      "s": 229092
+    },
+    "locales/vi/grade_10_curriculum.json": {
+      "h": "ed288ca96216e32f5ea02957445d7a8cc2635befcdbf42ccb06c2d50e330c955",
+      "s": 104324
+    },
+    "locales/ja/grade_10_curriculum.json": {
+      "h": "4f8255f82b7e5a4f5b43a2c5f574dbfb963b252d9e4a54aba98add3bf42ca960",
+      "s": 104868
+    },
+    "core/grade_11_curriculum.json": {
+      "h": "c185843515129d99ef502ef1a9c6029b4109ee8745a6598de5e9267deceb5bc1",
+      "s": 243012
+    },
+    "locales/vi/grade_11_curriculum.json": {
+      "h": "96fc922d902e5d104859f14a331c7eeb84513b16983a54622fc670c6d6bfc359",
+      "s": 106260
+    },
+    "locales/ja/grade_11_curriculum.json": {
+      "h": "6f42614283ec35e8315056daf432948d1bef93295256c61ca2456bdd4550ab91",
+      "s": 106900
+    },
+    "core/grade_12_curriculum.json": {
+      "h": "f8e3cdbc5127cfcd0bfb2443360379b190b5996d3a5dd30498b4b6e3cbcfcdae",
+      "s": 256372
+    },
+    "locales/vi/grade_12_curriculum.json": {
+      "h": "7dddf1a94e97ebb7e530205f00f555331cc408a90aebf053bb030e05137036ec",
+      "s": 151812
+    },
+    "locales/ja/grade_12_curriculum.json": {
+      "h": "548006bc5e11f1a3a8333b7193a7e014518a22471e5dd343619de615e7f3fb19",
+      "s": 125668
+    },
+    "locales/ko/grade_6_curriculum.json": {
+      "h": "4d918dead83e250b52d3ddd49dd26ea19d82efea771a573c3c45843cb158c7ba",
+      "s": 420212
+    }
+  }
+}
